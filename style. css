@@ -1,0 +1,63 @@
+/* تنسيق عام للصفحة */
+body {
+  background-color: #eef3ff;
+  font-family: Tahoma, Arial, sans-serif;
+  color: #333;
+  line-height: 1.9;
+  margin: 0;
+  padding: 0;
+}
+
+/* الهيدر */
+header {
+  background-color: #2b3a9e;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 17px;
+  margin: 5px;
+}
+
+/* الصورة الرئيسية */
+.main-img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+/* أقسام البحث */
+main {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 10px;
+}
+
+section {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #2b3a9e;
+  font-size: 24px;
+  border-bottom: 2px solid #ffd54f;
+  padding-bottom: 8px;
+}
+
+p {
+  font-size: 17px;
+}
+
+ul, ol {
+  font
